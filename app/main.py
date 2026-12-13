@@ -9,7 +9,8 @@ Migrations are not run here; the container entrypoint runs `alembic upgrade head
 Data is loaded by import scripts (e.g. `python -m scripts.eurostat`), not through the API.
 
 Endpoint:
-- POST /: population inside a polygon over all grids, plus the counted cells (None if too many)
+- POST /: population inside a polygon over all grids (each cell by the share of its area inside),
+  plus the counted cells clipped to the polygon (None if too many)
 """
 import os
 
