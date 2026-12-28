@@ -1,6 +1,6 @@
 # Dev/test tools (direct only). After editing, regenerate the lock file, see README "Dependencies".
 -c requirements.txt
-testcontainers==4.15.0
+testcontainers==4.16.0
 pytest==9.2.0
 httpx2==2.18.1
 pylint==4.2.1
