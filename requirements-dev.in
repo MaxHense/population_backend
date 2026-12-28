@@ -2,7 +2,7 @@
 -c requirements.txt
 testcontainers==4.15.0
 pytest==9.2.0
-httpx2==2.18.1
+httpx2==2.18.2
 pylint==4.2.1
 flake8==7.5.0
 pip-tools==7.7.0
