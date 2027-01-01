@@ -508,9 +508,9 @@ sqlalchemy==2.1.9 \
     #   alembic
     #   geoalchemy2
     #   sqlmodel
-sqlmodel==0.0.51 \
-    --hash=sha256:7e30062167be6147d00c6ed8001e5017933ffcc382f4e63d13fe40704521c051 \
-    --hash=sha256:b47f47170c3fc0e7f44a2a10931cc400c8c26adde8eebdc54601affd14cbcd4e
+sqlmodel==0.0.55 \
+    --hash=sha256:3073fa4b3faac53bb345b178b8cac50503d086dd1fa980cda5cae80aff91e6da \
+    --hash=sha256:5eafecda479470ac04aec1e7970005629d0d51735903a1669a2c823102d14ce9
     # via -r requirements.in
 starlette==1.10.0 \
     --hash=sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4 \
